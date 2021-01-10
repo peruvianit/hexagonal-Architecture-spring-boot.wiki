@@ -43,7 +43,7 @@ public class ApplicationConfig{
 }
 ```
 Questa implementazione è per evitare usare 
-> @Value("{io.peruvianit.app.code}")
+> @Value("${io.peruvianit.app.code}")
 
 invece viene implementato con @Autowired de la classe **ApplicationConfig**
 ```java
